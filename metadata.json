@@ -1,0 +1,7 @@
+{
+  "name": "Myanmar Minutes AI",
+  "description": "Voice-to-Meeting Minutes generator for Myanmar language, featuring summary extraction and PDF export.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
